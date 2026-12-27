@@ -2,3 +2,4 @@
 *.bz2
 *.key
 *.pem
+.DS_Store
